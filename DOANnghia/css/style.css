@@ -1,0 +1,777 @@
+
+
+  /*=============== BANNER  ===============*/
+
+  #banner{
+    background-color: #fff;
+    background-image: url("../images/bannerchinh.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    width: 100%;
+    margin-top: 85px;
+    padding: 50px 133px;
+    height: 700px;
+  }
+
+  #banner2{
+    background-color: #fff;
+    background-image: url("../images/banner6.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    width: 100%;
+    padding: 50px 133px;
+    height: 150px;
+  }
+
+  #banner2 p{
+    color: #fff;
+    text-align: center;
+    font-size: 30px;
+    padding-left: 32%;
+  }
+
+  @media screen and (max-width: 820px){
+    #banner2 p{
+      padding-left: 10%;
+    }
+  }
+
+  #banner .box_left{
+    width: 50%;
+    padding-top: 50px;
+  }
+
+  #banner .box_right{
+    width: 50%;
+    padding-top: 100px;
+  }
+
+ .box_left h2{
+    font-size: 55px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 100px;
+    color: #fff;
+  }
+
+  #banner .box_left p{
+    font-size: 20px;
+    color: #D0D0D0;
+  }
+
+  #banner .box_left button{
+    width: 160px;
+    height: 40px;
+    margin-top: 41px;
+    background: #1a1a1a;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 17px;
+    border-radius: 20px;transition: 0.4s;
+  }
+
+  #banner .box_left button:hover{
+    background: #b31217;
+  }
+
+  #banner .box_right {
+    padding-left: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #banner .box_right img{
+    margin: 0px 10px;
+    animation: animation 3s infinite linear;
+  }
+
+  #banner .box_right img:nth-child(1){
+    animation-delay: 1s;
+  }
+
+  #banner .box_right img:nth-child(2){
+    animation-delay: 2s;
+    
+  }
+
+  @keyframes animation{
+    0%{
+      transform: translateY(0px);
+    }
+    50%{
+      transform: translateY(-25px);
+    }
+    100%{
+      transform: translateY(0px);
+    }
+  }
+
+  @media screen and (max-width: 820px) {
+    #banner .box_left h2{
+      font-size: 55px;
+      font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      color: #fff;
+    }
+    #banner .box_right{
+      padding-left: 15px;
+      padding-top: 0px;
+      width: 50%;
+      display: flex;
+      align-items: center;
+      justify-content:unsafe;
+    }
+    #banner{
+      background-color: #fff;
+    background-image: url("bannerchinh.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    width: 100%;
+    margin-top: 50px;
+    padding: 10px 10px;
+    height: 550px;
+    }
+  }
+
+/*=============== MAIN Giới thiệu ===============*/
+
+/* Bố cục tổng quát */
+.main_gioithieu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Bố cục của phần giới thiệu đầu tiên (chữ bên trái, hình bên phải) */
+  .gioithieu1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  /* Bố cục của phần giới thiệu thứ hai (chữ bên phải, hình bên trái) */
+  .gioithieu2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-direction: row-reverse; /* Đổi thứ tự để chữ bên phải và hình bên trái */
+  }
+  
+  .row_left, .row_right {
+    width: 50%;
+    padding: 10px;
+  }
+  
+  .text_content_1, .text_content_2, .text_content_3, .text_content_4 {
+    text-align: left;
+  }
+  
+  .text_content_2, .text_content_4 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #B31217;
+  }
+  .text_content_1{
+    font-size: 50px;
+  }
+  .text_content_3 {
+    font-size: 30px;
+  }
+  
+  .row_left_content, .row_right_content {
+    text-align: justify;
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  
+  .row_left_bottom button, .row_right_bottom button {
+    width: 160px;
+    height: 40px;
+    background: #1a1a1a;
+    font-weight: bold;
+    font-size: 17px;
+    border-radius: 20px;
+    transition: 0.4s;
+  }
+  
+  .row_left_bottom button:hover, .row_right_bottom button:hover {
+    background: #b31217;
+  }
+  .row_right_bottom a{
+    color: #bbbaba;
+    text-decoration: none;
+  }
+  
+  figure {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  figure img {
+    width: 100%;
+    transition: transform .3s ease-in-out;
+  }
+  
+  figure:hover img {
+    transform: scale(1.1);
+  }
+  
+  /* Media Queries cho màn hình nhỏ */
+  @media screen and (max-width: 821px) {
+    .gioithieu1, .gioithieu2 {
+      flex-direction: column;
+    }
+  
+    .row_left, .row_right {
+      width: 100%;
+    }
+  }
+  
+  
+  
+  
+  
+
+
+
+/*=============== MAIN  ===============*/
+
+    /* ======= Thực đơn ======= */
+  .main_content{
+    margin: 0px auto;
+    padding-top: 20px;
+}
+@media (min-width: 1700px) {
+    .container {
+      width: 100%;
+    }
+}
+.container{
+    width: 100%;
+    padding-right: var(--bs-gutter-x, .75rem);
+    padding-left: var(--bs-gutter-x, .75rem);
+    margin-left: auto;
+    margin-right: auto;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+div{
+    display: block;
+    unicode-bidi: isolate;
+    margin-top: -8px;
+}
+@media screen and (max-width: 460px) {
+    .title_giua {
+        font-size: 23px;
+    }
+}
+
+#main_content {
+    display: flex;
+    flex-direction: column; /* Sắp xếp theo chiều dọc */
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    height: auto; /* Đặt chiều cao tự động để không chiếm toàn bộ màn hình */
+    text-align: center; /* Căn giữa nội dung bên trong */
+    font-family: "Montserrat Alternates", sans-serif;
+    padding: 20px; /* Thêm khoảng cách bên trong */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều cao tổng thể */
+}
+
+#content_chay {
+    display: flex;
+    flex-direction: column; /* Sắp xếp theo chiều dọc */
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    height: auto; /* Đặt chiều cao tự động để không chiếm toàn bộ màn hình */
+    text-align: center; /* Căn giữa nội dung bên trong */
+    font-family: "Montserrat Alternates", sans-serif;
+    padding: 20px; /* Thêm khoảng cách bên trong */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều cao tổng thể */
+}
+
+.title_giua h1 {
+    font-size: 24px; /* Kích thước font cho dòng đầu tiên */
+    margin-bottom: 5px; /* Giảm khoảng cách dưới tiêu đề h1 */
+}
+
+.sub_title {
+    font-size: 30px; /* Kích thước font cho dòng thứ hai lớn hơn */
+    font-weight: bold; /* Làm đậm dòng tiêu đề phụ */
+    margin: 5px 0; /* Giảm khoảng cách trên và dưới cho sub_title */
+}
+
+.title_giua h2 {
+    font-size: 22px; /* Kích thước font cho h2 */
+    margin: 5px 0; /* Giảm khoảng cách trên và dưới cho h2 */
+}
+
+.title_giua p {
+    font-size: 18px; /* Kích thước font cho đoạn văn */
+    margin: 10px 0; /* Giảm khoảng cách giữa các đoạn văn */
+    line-height: 1.6; /* Chiều cao dòng cho dễ đọc */
+}
+
+
+/*======tiếp===*/
+
+
+
+
+@media screen and (max-width: 603px) {
+    .hang_titlegiua {
+        background: url("icon_bottom_title.png") no-repeat;
+        background-size: 100% 100%;
+        margin: auto;
+        width: 100%;
+        height: 34px;
+    }
+}
+.hang_titlegiua{
+    background: url("icon_bottom_title.png") no-repeat;
+    margin: auto;
+    margin-top: 3%;
+    width: 200px;
+    height: 35px;
+}
+@media screen and (max-width: 1024px){
+    .content{
+        width: 98%;
+    }
+}
+.content{
+    width: 100%;
+    margin: auto;
+}
+.content_giua{
+    text-align: center;
+}
+@media screen and (max-width: 650px) {
+    .item_mn {
+        width: 100%;
+        margin: 0%;
+        margin-bottom: 15px;
+    }
+}
+.item_mn{
+    width: 30%;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: top;
+    border: 1px solid #ebdfdf;
+    padding: 1px;
+    background: #fff;
+    margin: 0.8% 1%;
+}
+.item_mn:hover{
+  box-shadow: 1px 1px 5px 3px #af4c4c;
+}
+.ten_mn{
+    border-radius: 10px;
+    height: 50px;
+    line-height: 50px;
+    background: linear-gradient(to right, #b31217, #e52d27);
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    padding: 2px 6px 0 20px;
+}
+
+@media screen and (max-width: 820px) {
+  .ten_mn {
+    height: 70px;
+    line-height: 30px;
+  }
+}
+
+.mn_left{
+    float: left;
+}
+.img_mn{
+    margin-bottom: 3%;
+    margin-top: 2%;
+}
+.img_mn .img{
+    width: 100%;
+}
+img{
+    max-width: 100% !important;
+}
+img, svg{
+    vertical-align: middle;
+}
+.ds_food{
+    width: 96%;
+    margin: auto;
+    height: 225px;
+    overflow-y: auto;
+}
+@media screen and (max-width: 460px) {
+    .ds_food {
+        height: 190px;
+    }
+}
+.lp-menu .list-food li p.name, .lp-menu .list-food li p.price, .price {
+  font-size: 15px;
+  font-weight: 600;
+}
+.ds_food_tong{
+    /* height: 32px; */
+    display: flex;
+    padding: 5px 0;
+    position: relative;
+    line-height: 25px;
+    line-height: 32px;
+    border-bottom: dashed 2px #bbbaba ;
+}
+
+.ds_food_tong p.stt{
+  padding-right: 10px;
+  text-align: center;
+  line-height: 20px;
+}
+p.stt span{
+  background-color: #333;
+  color: white;
+  padding: 0 5px;
+  border-radius: 3px;
+}
+.ds_food_tong p.name{
+  width: 80%;
+  flex-grow: 1;
+  text-align: left;
+  line-height: 20px;
+}
+.ds_food_tong p.price{
+  text-align: right;
+  min-width: 80px;
+  color: #c71d1d;
+  line-height: 20px;
+  font-weight: 700;
+}
+
+.clear{
+    clear: both;
+}
+.nextpage {
+  width: 100%;
+}
+
+.button{
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+.button button{
+  width: 160px;
+  height: 40px;
+  margin-top: 40px;
+  background: #1a1a1a;
+  font-weight: bold;
+  font-size: 17px;
+  border-radius: 20px;
+  /* transition: 0.4s; */
+  text-align: center;
+}
+
+.button a:hover{
+  color: #fff;
+}
+
+.button :hover{
+  background: #b31217;
+}
+
+.pagination{
+  justify-content: center;
+}
+
+.pagination :hover
+
+.page-link{
+  color: #1a1a1a;
+}
+
+/*=============== User comment ===============*/
+
+.swiper_comment{
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.comment_box{
+  width: 33%;
+  border: 0px solid red;
+  background: #fff;
+  border-radius: .5rem;
+  text-align: center;
+  padding: 3rem 2rem;
+  outline-offset: -1rem;
+  outline: #B31217 solid 1px;
+}
+
+.comment_box:hover{
+  box-shadow: 1px 1px 5px 4px #af4c4c;
+}
+
+.comment_box img{
+  height: 10rem;
+  width: 10rem;
+  border-radius: 50%;
+}
+
+.comment_box p{
+  padding: 1rem 0;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.comment_box h3{
+  padding-top: 1rem;
+}
+
+.stars{
+  color: orange;
+  font-size: 1.5rem;
+}
+
+@media screen and (max-width: 820px) {
+  .comment_box p {
+    padding: 0;
+    font-size: 1rem;
+  }
+}
+
+/* ===== Thư viện ảnh ===== */
+
+.slider_tva{
+    width: 1500px;
+    max-width: 100vw;
+    height: 400px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+.slider_tva .list_tva{
+    position: absolute;
+    width: max-content;
+    height: 100%;
+    left: 0;
+    top: 0;
+    display: flex;
+    transition: 1s;
+}
+.slider_tva .list_tva img{
+    width: 500px;
+    max-width: 100vw;
+    padding: 0 10px;
+    height: 100%;
+    object-fit: cover;
+}
+.slider_tva .buttons{
+    position: absolute;
+    top: 45%;
+    left: 5%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.slider_tva .buttons button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.453);
+    color: #fff;
+    border: none;
+    font-family: monospace;
+    font-weight: bold;
+}
+.slider_tva .dots{
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    color: #fff;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.slider_tva .dots li{
+    list-style: none;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    margin: 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.slider_tva .dots li.active{
+    width: 30px;
+}
+@media screen and (max-width: 768px){
+    .slider_tva{
+        height: 400px;
+    }
+}
+
+
+
+
+
+
+
+
+/* Dịch vụ của chúng tôi */
+#services_section {
+  text-align: center;
+  background-color: #fff;
+  padding: 50px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.services_section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.services_section p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.services_grid {
+  background-color: #fff;
+
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Khung dịch vụ với nền vàng */
+.service_item {
+  background: #fff;
+  border: 2px solid #e0b800; /* Border nhẹ hơn màu nền */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.service_item:hover {
+  transform: translateY(-10px);
+}
+
+.service_item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.icon img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+.service_item h3 {
+  font-size: 18px;
+  color: #333; /* Đổi màu chữ thành #333 để tương phản tốt hơn */
+  margin: 10px 0;
+}
+
+.service_item p {
+  font-size: 14px;
+  color: #444; /* Đổi màu chữ thành #444 để dễ đọc hơn trên nền vàng */
+}
+
+
+
+
+
+/* Định dạng cho phần banner */
+#banner3 {
+  background-image: url("../images/hinhanh.jpg"); /* Đường dẫn đến ảnh nền */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+
+/* Lớp phủ với nền mờ */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.5); /* Màu nền trong suốt cho chữ nổi bật hơn */
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center; /* Căn giữa nội dung */
+  color: #ffffff; /* Màu trắng cho toàn bộ văn bản */
+}
+
+/* Định dạng cho tiêu đề lớn */
+.overlay h2 {
+  font-size: 2.5em;
+  margin: 20px 0; /* Thêm khoảng cách trên và dưới */
+  color: #ffffff; /* Màu trắng cho tiêu đề lớn */
+}
+
+/* Định dạng cho tiêu đề phụ */
+.overlay h3 {
+  font-size: 1.5em;
+  margin: 10px 0 20px; /* Thêm khoảng cách trên và dưới */
+  color: #ffffff; /* Màu trắng cho tiêu đề phụ */
+}
+
+/* Định dạng cho đoạn văn */
+.overlay p {
+  font-size: 1.1em;
+  margin: 20px 0; /* Thêm khoảng cách trên và dưới */
+  color: #ffffff; /* Màu trắng cho đoạn văn */
+}
+
+/* Định dạng cho nút */
+.overlay .button {
+  padding: 15px 30px;
+  font-size: 1.1em;
+  color: #ffffff; /* Màu trắng cho chữ trong nút */
+  background-color: #2f2f2f;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  margin-top: 20px; /* Thêm khoảng cách trên cho nút */
+}
+
+.button:hover {
+  background-color: #4f4f4f;
+}
+
+
+
+
+
+
+
+

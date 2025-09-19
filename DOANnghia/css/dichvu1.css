@@ -1,0 +1,68 @@
+/* Container chính */
+main{
+    background-color: #333;
+}
+main .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 150px 20px; /* Chỉ padding theo chiều ngang để không bị lệch dọc */
+    max-width: 1200px; /* Đặt giới hạn chiều rộng để căn giữa */
+    margin: 0 auto; /* Căn giữa container theo chiều ngang */
+    
+}
+.introduce-iteam a{
+    text-decoration: none;
+}
+
+/* Phần Introduce-Top nằm ở trên cùng */
+.introduce-top {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px 0;
+        color: #fff;
+}
+
+/* Phần Introduce */
+.introduce {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center; /* Căn giữa các phần tử con */
+}
+
+
+/* Mỗi phần tử introduce-iteam có khoảng cách đều và bố cục hợp lý */
+.introduce-iteam {
+    flex: 1 1 calc(33.333% - 20px); /* Mỗi phần tử chiếm 1/3 hàng với khoảng cách 20px */
+    max-width: calc(33.333% - 20px);
+    text-align: center;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    transition: transform 0.3s;
+    box-sizing: border-box;
+}
+
+.introduce-iteam:hover {
+    transform: scale(1.05);
+}
+
+/* Styling cho phần nội dung trong introduce-iteam */
+.introduce-iteam img {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.introduce-iteam h3 {
+    color: #333;
+    font-size: 1.2em;
+}
+
+.introduce-iteam p {
+    color: #555;
+    font-size: 0.9em;
+}
+
+

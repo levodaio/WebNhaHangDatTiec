@@ -1,0 +1,47 @@
+
+
+/*---------------------- banner---------------------- */
+.slider-introduce {
+    width: 100%;
+    max-width: 1400px;
+    height: 500px;
+    margin: 50px ;
+    position: relative;
+    overflow: hidden;
+    background-color: #f7f7f7; /* Thêm màu nền để tránh khoảng trắng */
+}
+.slider-introduce .list-introduce {
+    position: absolute;
+    display: flex;
+    height: 100%;
+    left: 0;
+    top: 0;
+    transition: 1s ease;
+}
+.slider-introduce .item-a {
+    min-width: 100%; /* Mỗi item chiếm toàn bộ chiều rộng slider */
+    height: 100%;
+    flex: 0 0 100%; /* Đảm bảo mỗi item chỉ chiếm 100% */
+}
+.slider-introduce .item-a img {
+    width: 100%; /* Chiếm toàn bộ chiều rộng của item */
+    height: 100%;
+    object-fit: cover;
+}
+.slider-introduce .buttons-a {
+    position: absolute;
+    top: 45%; /* Có thể điều chỉnh giá trị này để căn giữa hơn */
+    left: 5%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.slider-introduce .buttons-a button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}

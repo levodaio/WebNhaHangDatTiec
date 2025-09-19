@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wine Of World</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/font/fontawesome-free-6.5.2/css/all.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+    <link rel="stylesheet" href="/view/css/style.css">
+    <link rel="stylesheet" href="/view/css/banner.css">
+    <link rel="stylesheet" href="/view/css/footer.css">
+    <link rel="stylesheet" href="/view/css/profile.css">
+    <link rel="stylesheet" href="/view/css/age.css"> 
+    <script src="/js/banner.js" defer></script>
+    <script src="/js/buyindex.js " defer></script>
+    <script src="/js/buy.js " defer></script>
+    <script src="/js/age.js " defer></script>
+</head>
+<script>
+  // Lấy các phần tử dropdown
+  const loginIcon = document.querySelector('.login-icon');
+  const loginDropdown = document.getElementById('login-dropdown');
+
+  const wineMenu = document.querySelector('.menu li:nth-child(2)'); // Lấy menu "RƯỢU VANG"
+  const wineDropdown = document.getElementById('wine-dropdown');
+
+  const accessoriesMenu = document.querySelector('.menu-item');
+  const accessoriesDropdown = document.getElementById('accessories-dropdown');
+
+  // Toggle menu dropdown khi hover vào phần login
+  loginIcon.addEventListener('mouseenter', () => {
+      loginDropdown.classList.add('show');
+  });
+
+  loginIcon.addEventListener('mouseleave', () => {
+      loginDropdown.classList.remove('show');
+  });
+
+  // Toggle menu dropdown cho "RƯỢU VANG"
+  wineMenu.addEventListener('mouseenter', () => {
+      wineDropdown.classList.add('show');
+  });
+
+  wineMenu.addEventListener('mouseleave', () => {
+      wineDropdown.classList.remove('show');
+  });
+
+  // Toggle menu dropdown cho "PHỤ KIỆN"
+  accessoriesMenu.addEventListener('mouseenter', () => {
+      accessoriesDropdown.classList.add('show');
+  });
+
+  accessoriesMenu.addEventListener('mouseleave', () => {
+      accessoriesDropdown.classList.remove('show');
+  });
+</script>
+
+<body>
+    <header>
+        <!-- Phần trên của header -->
+        <div class="header-top">
+            <div class="logo">
+                <img src="/img/logo.jpg" alt="Logo">
+                <h1>The Wine Of World</h1>
+            </div>
+    
+            <div class="search-menu">
+                <input type="text" placeholder="Tìm kiếm...">
+                <i class="fas fa-magnifying-glass search-icon"></i>
+            </div>
+    
+            <div class="header-icons">
+                <div class="login-icon">
+                <a href="/login/login.php"><i class="fa-solid fa-user"></i></a>
+                    <!-- Bỏ phần dropdown-menu -->
+                </div>
+                <a href="/html/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+        </div>
+    
+        <div class="header-bottom">
+            <ul class="menu">
+                <li>
+                    <i class="fa-solid fa-house show-icon"></i>
+                    <a href="/html/index.html">TRANG CHỦ</a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-wine-bottle show-icon"></i>
+                    <a href="/html/vangy.html">RƯỢU VANG</a>
+                    <ul class="menu-drop" id="wine-dropdown">
+                        <li><a href="/html/lyuongruou.html">VANG ĐỎ</a></li>
+                        <li><a href="/html/decanter.html">VANG TRẮNG</a></li>
+                        <li><a href="/html/dungcukhui.html">VANG Ý</a></li>
+                        <li><a href="/html/dungcukhui.html">VANG PHÁP</a></li>
+                        <li><a href="/html/dungcukhui.html">VANG TÂY BAN NHA</a></li>
+                        <li><a href="/html/dungcukhui.html">VANG CHILE</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <i class="fa-regular fa-gift show-icon"></i>
+                    <a href="/html/vangphap.html">KHUYẾN MÃI</a>
+                </li>
+                <li>
+                    <i class="fa-regular fa-address-book show-icon"></i>
+                    <a href="/html/lienhe.html">LIÊN HỆ</a>
+                </li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-cart-shopping show-icon"></i>
+                    <a href="/html/phukien.html">PHỤ KIỆN</a>
+                    <ul class="menu-drop" id="accessories-dropdown">
+                        <li><a href="/html/lyuongruou.html">Ly Uống Rượu Vang</a></li>
+                        <li><a href="/html/decanter.html">Decanter</a></li>
+                        <li><a href="/html/dungcukhui.html">Đồ Khui</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="profile-container">
+            <!-- Khung bên trái với avatar và nút cập nhật -->
+            <div class="profile-background">
+                <div class="avatar-container" id="avatar-container">
+                    <label class="change-avatar">
+                        Thay Đổi Ảnh
+                        <input type="file" accept="image/*" onchange="changeBackground(event)">
+                    </label>
+                </div>
+                <div class="profile-actions">
+                    <button>Cập Nhật Thông Tin</button>
+                    <button>Lưu</button>
+                </div>
+            </div>
+    
+            <!-- Phần bên phải chứa thông tin tài khoản -->
+            <div class="profile-info">
+                <h2>Thông Tin Tài Khoản</h2>
+                <div>
+                    <label for="username">Tên đăng nhập:</label>
+                    <input type="text" id="username" placeholder="Nhập tên đăng nhập">
+                </div>
+                <div>
+                    <label for="fullname">Họ và tên:</label>
+                    <input type="text" id="fullname" placeholder="Nhập họ và tên">
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Nhập email">
+                </div>
+                <div>
+                    <label for="phone">Số điện thoại:</label>
+                    <input type="text" id="phone" placeholder="Nhập số điện thoại">
+                </div>
+                <div>
+                    <label for="gender">Giới tính:</label>
+                    <select id="gender">
+                        <option value="">Chọn giới tính</option>
+                        <option value="male">Nam</option>
+                        <option value="female">Nữ</option>
+                        <option value="other">Khác</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="dob">Ngày sinh:</label>
+                    <input type="date" id="dob" placeholder="Chọn ngày sinh">
+                </div>
+            </div>
+        </div>
+    </main>
+    
+
+    <footer class="footer">
+        <div class="footer-top">
+          <div class="footer-top-item">
+            <span class="icon">💯</span>
+            <p>Cam kết 100% Hàng chính hãng</p>
+          </div>
+          <div class="footer-top-item">
+            <span class="icon">🚚</span>
+            <p>Giao hàng siêu tốc<br>Nhận hàng chỉ trong 30 phút</p>
+          </div>
+          <div class="footer-top-item">
+            <span class="icon">🔄</span>
+            <p>Đổi trả trong 15 ngày<br>(Xem chi tiết)</p>
+          </div>
+          <div class="footer-top-item">
+            <span class="icon">💬</span>
+            <p>Tư vấn tận tâm<br>Chuyên nghiệp & chu đáo</p>
+          </div>
+        </div>
+        
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Sản Phẩm</h3>
+            <ul>
+              <li>Rượu vang</li>
+              <li>Best Buy</li>
+              <li>Phụ Kiện & More</li>
+              <li>Khuyến Mãi</li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Dịch Vụ Khách Hàng</h3>
+            <ul>
+              <li>Hướng dẫn mua hàng</li>
+              <li>Hình thức thanh toán</li>
+              <li>Câu hỏi thường gặp</li>
+              <li>Cẩm nang thưởng thức rượu vang</li>
+              <li>Đăng ký để nhận Ưu Đãi</li>
+              <li>Liên hệ</li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Chính Sách</h3>
+            <ul>
+              <li>Chính sách giao hàng</li>
+              <li>Chính sách đổi trả & hoàn tiền</li>
+              <li>Chính sách khách hàng thân thiết</li>
+              <li>Chính sách bảo mật thông tin</li>
+              <li>Chính sách khách hàng doanh nghiệp (B2B)</li>
+            </ul>
+          </div>
+        
+      
+        <div class="footer-section">
+          <div class="support-info">
+            <h3>Tổng Đài Hỗ Trợ</h3>
+            <p>Hotline 1: 0938 056 946 (8:30 - 21:00)</p>
+            <p>Hotline 2: 0868 100 500 (7:00 - 21:30)</p>
+      
+            <div class="social-media">
+              <a href="#">
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+         
+        </div>
+        </div>
+      
+        <div class="footer-legal">
+          <p>Không bán rượu, bia cho người dưới 18 tuổi.</p>
+        </div>
+      </footer>
+
+      <script>
+        // Thay đổi hình nền của avatar khi người dùng chọn ảnh
+        function changeBackground(event) {
+            const reader = new FileReader();
+            reader.onload = function(){
+                const background = document.querySelector('.avatar-container');
+                background.style.backgroundImage = `url(${reader.result})`;
+            }
+            reader.readAsDataURL(event.target.files[0]);
+        }
+    </script>
+</body>
+</html>

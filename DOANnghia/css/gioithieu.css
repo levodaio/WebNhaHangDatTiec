@@ -1,0 +1,90 @@
+
+main{
+    padding-top: 150px;
+    background-color: #333;
+    
+}
+
+.service-intro {
+    text-align: center;
+    padding: 2em;
+    background-color: #f3f2ef;
+    color: #2d3e50;
+}
+
+.service-intro h2 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    color: #37485d;
+}
+
+.service-intro p {
+    font-size: 1.2em;
+    max-width: 600px;
+    margin: 0 auto;
+    color: #7a8a97;
+}
+
+.services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+   
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 900px;
+    width: 100%;
+    padding: 2em;
+    margin: 1em 0;
+    border-radius: 10px;
+    background-color: #f3f2ef;
+}
+.service-item-left{
+    display: block;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.service-item-right{
+   
+    width: 50%;
+}
+
+.service-item h3 {
+    font-size: 1.8em;
+    color: #37485d;
+    margin: 0;
+    text-align: center;
+    
+}
+
+.service-highlight {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    /* font-family: "Brush Script MT", cursive; */
+    font-size: 40px;
+    color: #b38b6d;
+    width: 100%; /* Chiếm hết chiều ngang của phần tử chứa */
+    height: 1.2em; /* Đặt chiều cao theo ý muốn để canh giữa chữ */
+}
+
+.service-item p {
+    font-size: 20px;
+    color: #7a8a97;
+    margin-top: 0.5em;
+}
+
+.service-item-right img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    margin-left: 20px;
+}

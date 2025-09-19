@@ -1,0 +1,364 @@
+.new-main-content {
+    padding: 150px 50px;
+}
+
+.content-section {
+    display: flex;
+    gap: 20px; /* Khoảng cách giữa các cột */
+    align-items: flex-start; /* Căn các mục con lên đỉnh */
+    width: 100%;
+}
+
+.menu-wrapper-alt {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Khoảng cách giữa các menu */
+    width: 70%;
+}
+
+/* Container cho các menu */
+.menu-box {
+    flex: 1 1 calc(45% - 20px); /* 45% để đảm bảo mỗi hàng có 2 menu với khoảng cách hợp lý */
+    background-color: #fff9ec;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Đảm bảo phần "Thêm món ăn" nằm ở cuối */
+.menu-box:last-child .add-item-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.menu-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+}
+
+.menu-entries-alt {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-bottom: 10px;
+    max-height: 260px; /* Chiều cao tối đa cho menu-items */
+}
+
+.menu-entry {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted #ccc;
+    font-size: 16px;
+}
+
+.menu-entry img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.menu-total-alt {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: right;
+    color: #d9822b;
+    font-size: 18px;
+}
+
+.add-item-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.add-item-button img {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+/* Form đặt đơn */
+.booking-form {
+    width: 30%;
+    position: sticky;
+    top: 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0; /* Giữ cố định chiều rộng */
+}
+
+.booking-form h2 {
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+    margin-bottom: 15px;
+}
+
+.booking-form label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.booking-form button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #d98a17;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.booking-form button:hover {
+    background-color: #e0a10f;
+}
+
+/* Popup của chọn món */
+.overlay-menu-alt {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.overlay-alt, .overlay-menu-alt {
+    display: none; /* Ẩn lớp phủ mặc định */
+}
+
+.popup-menu-alt {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    color: #333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 500px;
+    max-height: 400px;
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+}
+
+.popup-menu-alt h3 {
+    margin: 0;
+    padding: 10px 0;
+    font-size: 18px;
+    text-align: center;
+    color: #444;
+    font-weight: bold;
+}
+
+#popupContentAlt {
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex: 1;
+    padding-right: 10px;
+    max-height: 250px; /* Giới hạn chiều cao của phần nội dung */
+    padding: 10px 0;
+}
+
+.popup-item-alt {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 16px;
+    color: #555;
+}
+
+.popup-item-alt:hover {
+    background-color: #ffe6cc;
+    transform: scale(1.02);
+}
+
+.popup-footer-alt {
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.popup-footer-alt button {
+    padding: 8px 16px;
+    background-color: #f9c74f;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.popup-footer-alt button:hover {
+    background-color: #f1b94e;
+}
+
+/* Popup đơn hàng chi tiết */
+.overlay-alt {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none; /* Ẩn overlay mặc định */
+}
+
+.popup-alt {
+    background-color: #fff;
+    width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none; /* Ẩn popup mặc định */
+}
+
+.popup-content-alt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.popup-alt h3 {
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+    margin-bottom: 10px;
+}
+
+.popup-alt p {
+    font-size: 14px;
+    color: #333;
+}
+
+.popup-alt h4 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #d98a17;
+    margin-top: 10px;
+}
+
+#popupMenuAlt {
+    max-height: 150px; /* Giới hạn chiều cao của khu vực thực đơn */
+    overflow-y: auto; /* Thêm thanh cuộn dọc khi cần */
+    margin-top: 5px;
+    padding-right: 5px;
+}
+
+.popup-alt .menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    color: #555;
+}
+
+.popup-alt button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #d98a17;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.popup-alt button:hover {
+    background-color: #e0a10f;
+}
+
+/* Nút thêm món ăn */
+.menu-box#customMenuBoxAlt .add-item-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.add-item-button img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+.add-item-button:hover {
+    background-color: #43a047;
+}
+
+/* Hiển thị overlay và popup khi bật */
+.overlay-menu-alt.show,
+.overlay-alt.show {
+    display: none;
+}
+
+.popup-menu-alt.show,
+.popup-alt.show {
+    display: none;
+}

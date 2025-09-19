@@ -1,0 +1,359 @@
+.main-birthday-content {
+    padding: 150px 50px;
+}
+
+.birthday-section {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.birthday-menu-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 70%;
+}
+
+.birthday-menu-box {
+    flex: 1 1 calc(45% - 20px);
+    background-color: #fff9ec;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.birthday-menu-box:last-child .birthday-add-item-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.birthday-menu-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+}
+
+.birthday-menu-entries {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-bottom: 10px;
+    max-height: 260px;
+}
+
+.birthday-menu-entry {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted #ccc;
+    font-size: 16px;
+}
+
+.birthday-menu-entry img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.birthday-menu-total {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: right;
+    color: #d9822b;
+    font-size: 18px;
+}
+
+.birthday-add-item-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.birthday-add-item-button img {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+/* Form đặt đơn */
+.birthday-booking-form {
+    width: 30%;
+    position: sticky;
+    top: 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0;
+}
+
+.birthday-booking-form h2 {
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+    margin-bottom: 15px;
+}
+
+.birthday-booking-form label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.birthday-booking-form input,
+.birthday-booking-form select,
+.birthday-booking-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.birthday-booking-form button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #d98a17;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.birthday-booking-form button:hover {
+    background-color: #e0a10f;
+}
+
+/* Popup của chọn món */
+.birthday-overlay-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    display: none;
+}
+
+.birthday-popup-menu {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    color: #333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 500px;
+    max-height: 400px;
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+}
+
+.birthday-popup-menu h3 {
+    margin: 0;
+    padding: 10px 0;
+    font-size: 18px;
+    text-align: center;
+    color: #444;
+    font-weight: bold;
+}
+
+#birthdayPopupContent {
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex: 1;
+    padding-right: 10px;
+    max-height: 250px;
+    padding: 10px 0;
+}
+
+.birthday-popup-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 16px;
+    color: #555;
+}
+
+.birthday-popup-item:hover {
+    background-color: #ffe6cc;
+    transform: scale(1.02);
+}
+
+.birthday-popup-footer {
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.birthday-popup-footer button {
+    padding: 8px 16px;
+    background-color: #f9c74f;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.birthday-popup-footer button:hover {
+    background-color: #f1b94e;
+}
+
+/* Popup đơn hàng chi tiết */
+.birthday-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+}
+
+.birthday-popup {
+    background-color: #fff;
+    width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+
+.birthday-popup-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.birthday-popup h3 {
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+    margin-bottom: 10px;
+}
+
+.birthday-popup p {
+    font-size: 14px;
+    color: #333;
+}
+
+.birthday-popup h4 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #d98a17;
+    margin-top: 10px;
+}
+
+#birthdayPopupMenu {
+    max-height: 150px;
+    overflow-y: auto;
+    margin-top: 5px;
+    padding-right: 5px;
+}
+
+.birthday-popup .birthday-menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    color: #555;
+}
+
+.birthday-popup button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #d98a17;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.birthday-popup button:hover {
+    background-color: #e0a10f;
+}
+
+/* Nút thêm món ăn */
+.birthday-menu-box#birthdayCustomMenuBox .birthday-add-item-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.birthday-add-item-button img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+.birthday-add-item-button:hover {
+    background-color: #43a047;
+}
+
+/* Hiển thị overlay và popup khi bật */
+.birthday-overlay-menu.show,
+.birthday-overlay.show {
+    display: none;
+}
+
+.birthday-popup-menu.show,
+.birthday-popup.show {
+    display: none;
+}

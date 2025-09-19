@@ -1,0 +1,263 @@
+/* Đặt reset để loại bỏ các kiểu mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.admin-content {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Thanh bên trái */
+.admin-content-left {
+    width: 250px;
+    background-color: #343a40;
+    color: #fff;
+    padding: 20px;
+    position: relative;
+}
+
+.admin-content-left ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.admin-content-left ul li {
+    position: relative;
+    transition: all 0.3s;
+}
+
+.admin-content-left ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    display: block;
+    padding: 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.admin-content-left ul li a:hover {
+    background-color: #495057;
+}
+.nav__logo{
+    padding-left: 20%;
+}
+
+/* Dropdown menu */
+.admin-content-left ul li ul {
+    display: none;
+    background-color: #495057;
+    padding: 0;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    z-index: 1;
+    margin-top: 10px;
+}
+
+.admin-content-left ul li.expanded ul {
+    display: block;
+}
+
+.admin-content-left ul li ul li a {
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+.admin-content-left ul li ul li a:hover {
+    background-color: #343a
+}
+
+/* Nội dung bên phải */
+.col-md-12 {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-content-right {
+    flex: 1;
+    padding: 20px;
+    background-color: #d7d4d4;
+    border-left: 2px solid #444343;
+}
+
+.admin-content-right h1,
+.admin-content-right h4 {
+    margin-bottom: 20px;
+}
+
+.admin-content-right form {
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.admin-content-right label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.admin-content-right input[type="text"],
+.admin-content-right input[type="file"],
+.admin-content-right select {
+    width: 13%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #272626;
+    border-radius: 4px;
+}
+
+.admin-content-right input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #323332;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.admin-content-right input[type="submit"]:hover {
+    background-color: #1a1b1d;
+}
+
+/* Tùy chỉnh nút tìm kiếm */
+.search-button {
+    background-color: #343a40; /* Màu nền xanh dương */
+    color: #fff; /* Màu chữ trắng */
+    border: none; /* Xóa viền mặc định */
+    padding: 10px 20px; /* Khoảng cách trong nút */
+    font-size: 16px; /* Kích thước chữ */
+    font-weight: bold; /* Chữ đậm */
+    border-radius: 5px; /* Bo góc */
+    cursor: pointer; /* Đổi con trỏ thành hình tay */
+    transition: background-color 0.3s ease; /* Hiệu ứng chuyển màu mượt */
+}
+
+/* Hiệu ứng khi di chuột qua nút */
+.search-button:hover {
+    background-color: #d88f22; /* Màu nền tối hơn khi hover */
+}
+
+/* Hiệu ứng khi nhấn vào nút */
+.search-button:active {
+    background-color: #003d80; /* Màu nền đậm hơn khi nhấn */
+    transform: scale(0.98); /* Hiệu ứng nhỏ lại một chút khi nhấn */
+}
+
+/* Bảng danh sách món ăn */
+.dish-list-container {
+    max-height: 300px; /* Giới hạn chiều cao */
+    overflow-y: auto;  /* Thêm thanh cuộn dọc */
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #454343;
+    text-align: left;
+}
+
+table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table img {
+    max-width: 100px;
+    height: auto;
+}
+
+table a {
+    color: #000000;
+    text-decoration: none;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+.form-control{
+    padding: 10px 20px;
+}
+
+.content-container {
+    display: flex;
+    gap: 20px;
+}
+
+.content-left,
+.content-right {
+    flex: 1;
+}
+
+.content-left {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.content-right {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow-x: auto; /* Nếu bảng quá rộng */
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.table th {
+    background-color: #f4f4f4;
+}
+
+.scrollable-table {
+    max-height: 270px; /* Chiều cao cố định (đủ cho 4 món ăn) */
+    overflow-y: auto; /* Thanh cuộn dọc */
+    border: 1px solid #ddd; /* Viền xung quanh để phân biệt */
+    margin-bottom: 20px; /* Khoảng cách dưới */
+}
+
+.scrollable-table table {
+    width: 100%; /* Đảm bảo bảng hiển thị đầy đủ chiều ngang */
+    border-collapse: collapse;
+}
+
+.scrollable-table th,
+.scrollable-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.scrollable-table th {
+    background-color: #f4f4f4;
+}

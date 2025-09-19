@@ -1,0 +1,204 @@
+main {
+    margin-top: 5%;
+    background-color: #333;
+}
+
+/* sanhchứa nội dung chính */
+.sanh {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Giới thiệu trung tâm */
+.intro {
+    text-align: center;
+    padding: 40px;
+    width: 70%;
+    color: #fff;
+}
+
+.intro h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Menu chọn sảnh */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 50px 0;
+}
+
+.menu a {
+    font-size: 18px;
+    color: #333;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #555;
+    color: #fff;
+}
+
+/* Hiển thị thông tin sảnh */
+.hall-info {
+    display: none;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #333;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Flexbox cho bố cục: Hình bên trái, văn bản bên phải */
+.hall-details {
+    display: flex;
+    gap: 20px;
+    /* Khoảng cách giữa hình ảnh và văn bản */
+    align-items: center;
+    /* Căn chỉnh theo chiều dọc */
+}
+
+/* Hình ảnh chiếm 50% chiều rộng */
+.hall-details img {
+    width: 50%;
+    border-radius: 8px;
+    object-fit: cover;
+    /* Đảm bảo hình ảnh không bị méo */
+}
+
+/* Phần văn bản chiếm 50% chiều rộng */
+.info-text {
+    width: 50%;
+    font-size: 16px;
+    color: #fff;
+    
+}
+
+/* Tiêu đề văn bản */
+.info-text h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Mô tả các thông tin sảnh */
+.info-text p {
+    margin-bottom: 10px;
+    
+}
+
+/* Cải thiện việc hiển thị khi sảnh được chọn */
+.hall-info.show {
+    display: block;
+}
+
+/* Divider giữa hình và văn bản */
+.divider {
+    height: 1px;
+    background-color: #eee;
+    margin: 20px 0;
+}
+
+
+/* Khung liên hệ */
+.contact-box {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    padding: 40px;
+    margin-top: 60px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative;
+    /* Để tạo đường viền dưới */
+    border: 2px solid #333;
+    /* Viền đen sang trọng */
+}
+
+.contact-box:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color: #333;
+    /* Đường viền thứ hai màu đen */
+}
+
+/* Tiêu đề khung liên hệ */
+.contact-box h3 {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Các trường nhập liệu */
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #333;
+    /* Viền đen cho các trường nhập */
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #f2f2f2;
+    /* Nền sáng cho các trường nhập */
+    color: #333;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hiệu ứng khi hover vào input và textarea */
+.contact-box input:focus,
+.contact-box textarea:focus {
+    outline: none;
+    border: 1px solid #555;
+    /* Viền đậm hơn khi focus */
+    background-color: #fff;
+    /* Nền sáng hơn khi focus */
+}
+
+/* Nút gửi thông tin */
+.contact-box button {
+    width: 100%;
+    padding: 15px;
+    background-color: #333;
+    /* Nền đen cho nút */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.contact-box button:hover {
+    background-color: #555;
+    /* Nền nút sáng hơn khi hover */
+    transform: translateY(-2px);
+    /* Tạo hiệu ứng đẩy lên khi hover */
+}

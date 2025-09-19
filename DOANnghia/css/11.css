@@ -1,0 +1,423 @@
+
+main{
+    padding: 150px 50px;
+    
+}
+
+
+.main-container {
+    display: flex;
+    gap: 20px; /* Khoảng cách giữa các cột */
+    align-items: flex-start; /* Căn các mục con lên đỉnh */
+    width: 100%;
+}
+.menus-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    
+    gap: 20px; /* Khoảng cách giữa các menu */
+    width: 70%;
+   
+  
+}
+/* Container cho các menu */
+.menu-container {
+    flex: 1 1 calc(45% - 20px); /* 45% để đảm bảo mỗi hàng có 2 menu với khoảng cách hợp lý */
+    background-color: #fff9ec;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+/* Đảm bảo phần "Thêm món ăn" nằm ở cuối */
+.menu-container:last-child .add-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.menu-header {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+}
+.menu-items {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-bottom: 10px;
+    max-height: 260px; /* Chiều cao tối đa cho menu-items */
+}
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted #ccc;
+    font-size: 16px;
+    align-items: center;
+}
+
+.menu-item img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.total {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: right;
+    color: #d9822b;
+    font-size: 18px;
+}
+
+
+
+.add-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.add-menu-button img {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+/* Form đặt đơn */
+.order-form {
+    width: 30%;
+    border: 1px solid #ddd;
+    position: sticky;
+    top: 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0; /* Giữ cố định chiều rộng */
+      
+}
+
+.order-form h2 {
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+    margin-bottom: 15px;
+}
+
+.order-form label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.order-form button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #d98a17;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.order-form button:hover {
+    background-color: #e0a10f;
+}
+
+
+/* Popup của chọn món */
+.overlay-menu {
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+.overlay, .overlay-menu {
+    display: none; /* Ẩn lớp phủ mặc định */}
+
+
+.popup-menu {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    color: #333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 500px;
+    max-height: 400px;
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+}
+
+.popup-menu h3 {
+    margin: 0;
+    padding: 10px 0;
+    font-size: 18px;
+    text-align: center;
+    color: #444;
+    font-weight: bold;
+}
+
+#popupContent {
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex: 1;
+    padding-right: 10px;
+    max-height: 250px; /* Giới hạn chiều cao của phần nội dung */
+    padding: 10px 0;
+}
+
+.popup-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 16px;
+    color: #555;
+}
+
+.popup-item:hover {
+    background-color: #ffe6cc;
+    transform: scale(1.02);
+}
+
+.popup-footer {
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.popup-footer button {
+    padding: 8px 16px;
+    background-color: #f9c74f;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.popup-footer button:hover {
+    background-color: #f1b94e;
+}
+
+ 
+
+
+/* Popup đơn hàng chi tiết */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none; /* Ẩn overlay mặc định */
+
+
+    display: none;
+    z-index: 999;
+ 
+}
+.overlay.visible {
+    display: block; /* Hiển thị lớp phủ khi có lớp visible */
+}
+
+
+.popup {
+    background-color: #fff;
+    width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none; /* Ẩn popup mặc định */
+    z-index: 1000;
+}
+
+.popup.visible {
+    display: block; /* Hiển thị popup khi có lớp visible */
+}
+
+.popup-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.popup h3 {
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #d98a17;
+    margin-bottom: 10px;
+}
+
+.popup p {
+    font-size: 14px;
+    color: #333;
+}
+
+.popup h4 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #d98a17;
+    margin-top: 10px;
+}
+/* Khu vực thực đơn với giới hạn chiều cao và thanh cuộn */
+#popupMenu {
+    max-height: 150px; /* Giới hạn chiều cao của khu vực thực đơn */
+    overflow-y: auto; /* Thêm thanh cuộn dọc khi cần */
+    margin-top: 5px;
+    padding-right: 5px;
+}
+
+.popup .menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    color: #555;
+}
+
+.popup button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #d98a17;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.popup button:hover {
+    background-color: #e0a10f;
+} 
+
+
+
+/* Nút thêm món ăn */
+.menu-container#customMenuContainer .add-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    background-color: #43a047;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
+.add-menu-button img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+.add-menu-button:hover {
+    background-color: #43a047;
+}
+
+/* Hiển thị overlay và popup khi bật */
+.overlay-menu.show,
+.overlay.show {
+    display: none;
+}
+
+.popup-menu.show,
+.popup.show {
+    display: none;
+}
+/* Làm mờ nền khi thông báo xuất hiện */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Làm mờ nền */
+    z-index: 999; /* Đặt trên mọi nội dung */
+    display: none; /* Mặc định ẩn */
+}
+
+/* Kiểu dáng thông báo */
+.notification {
+    position: fixed;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Đặt trên overlay */
+    display: none; /* Mặc định ẩn */
+    opacity: 0; /* Mặc định ẩn */
+    transition: opacity 0.5s ease-in-out; /* Hiệu ứng hiện/ẩn */
+}
+
+/* Hiển thị thông báo */
+.notification.show {
+    display: block; /* Hiển thị thông báo */
+    opacity: 1; /* Hiện thông báo */
+}

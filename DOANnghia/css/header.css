@@ -1,0 +1,160 @@
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1b1b1b;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+    padding: 1rem 0;
+   
+}
+
+.container {
+    max-width: 1120px;
+    margin:0  50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+/* Tạo nhóm cho logo và social icons */
+.nav__left {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* Khoảng cách giữa logo và social icons */
+}
+
+.nav__logo img {
+    width: 100px; /* Kích thước logo */
+    height: auto; /* Giữ tỷ lệ ảnh */
+}
+
+/*=============== SOCIAL ICONS ===============*/
+.social-icons {
+    display: flex;
+    gap: 10px; /* Khoảng cách giữa các icon */
+}
+
+.social-icons a {
+    color: #ffa726; /* Màu icon */
+    font-size: 24px;
+    text-decoration: none;
+    outline: none;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ffd54f; /* Màu khi hover */
+}
+
+/*=============== NAVIGATION MENU ===============*/
+.nav__menu ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin-top: 0.5rem; /* Thêm khoảng cách phía trên menu */
+}
+
+.nav__link {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+    letter-spacing: 0.5px; /* Giãn cách chữ nhẹ */
+    padding-bottom: 0.25rem; /* Thêm khoảng cách dưới để hover line không sát chữ */
+    position: relative;
+}
+
+.nav__link:hover {
+    color: #ffa726;
+    transform: translateY(-2px); /* Di chuyển chữ lên chút khi hover */
+}
+.nav__link::after {
+    content: ""; 
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #ffa726; /* Màu gạch chân */
+    transition: width 0.3s ease;
+}
+.nav__menu {
+    margin-top: -5px; /* Đảm bảo menu luôn nằm ngang giữa */
+}
+/* Hiệu ứng line xuất hiện khi hover */
+.nav__link:hover::after {
+    width: 100%; /* Gạch chân dài theo chữ khi hover */
+}
+
+.welcome-message .welcome-icon{
+    display: none;
+}
+.header-icons{
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    gap: 15px; /* Khoảng cách giữa các phần tử */
+    margin-top: -5px;
+    
+}
+.header-icons .welcome-message {
+    display: flex; /* Căn chỉnh ngang */
+    align-items: center; /* Căn giữa nội dung theo chiều dọc */
+    gap: 10px; /* Khoảng cách giữa icon và chữ */
+    margin-top: -8px;
+}
+.header-icons .welcome-message .welcome-text {
+    font-size: 16px; /* Kích thước chữ */
+    color: #ffa726;/* Màu chữ */
+    margin: 0; /* Loại bỏ khoảng cách thừa */
+    font-weight: bold; /* Tô đậm chữ */
+}
+
+/* Chào mừng người dùng */
+.header-icons .welcome-message .welcome-text p {
+    margin: 0; /* Loại bỏ khoảng cách thừa */
+    font-size: 16px; /* Tùy chỉnh kích thước chữ */
+    color: #ffa726; /* Đảm bảo chữ màu trắng */
+}
+.header-icons p.welcome-text:hover{
+    color: #f3d1a3; /* Đổi màu khi hover */
+}
+
+/* Đăng nhập, Đăng xuất và biểu tượng giỏ hàng */
+.header-icons a, .header-icons i {
+    color: #fff; /* Đảm bảo các biểu tượng và liên kết có màu trắng */
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.header-icons a.logout {
+    color: #ffa726;; /* Màu đỏ cho nút đăng xuất */
+    text-decoration: none; /* Bỏ gạch chân */
+    font-size: 16px; /* Kích thước chữ */
+    font-weight: bold;
+    transition: color 0.3s ease; /* Hiệu ứng hover */
+}
+
+.header-icons a.logout:hover{
+    color: #f3d1a3; /* Đổi màu khi hover */
+}
+
+
+.login-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.login {
+   gap: 20px;
+    padding: 10px;
+   
+    
+}

@@ -1,0 +1,127 @@
+/*=============== FOOTER ===============*/
+
+footer {
+    background-color: #1b1b1b;
+    color: #ddd;
+    
+  }
+  
+  .footer-container {
+    padding-top: 20px;
+    display: flex;
+    flex-wrap: wrap; /* Để xuống dòng khi không đủ chỗ */                                                                                                                                                                                                                                                                                                               
+    justify-content: space-between;
+    align-items: center;
+    
+    margin: auto;
+    padding-bottom: 20px;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+  }
+  .footer-logo{
+    text-align: start;
+    margin: 50px;
+  }
+  
+  /* Phần logo */
+  .footer-logo h1 {
+    font-size: 32px;
+    color: #00bcd4;
+    margin: 10px;
+  }
+  
+  .footer-logo h1 span {
+    color: #ff9900;
+    font-size: 20px;
+  }
+  
+  /* Menu liên kết */
+  .footer-menu {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+  }
+  .footer-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+  }
+  
+  .footer-menu ul li {
+    margin: 10px 0;
+  }
+  
+  .footer-menu ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 20px;
+  }
+  
+  .footer-menu ul li a:hover {
+    color: #00bcd4;
+  }
+  
+  /* Phần thông tin và liên kết xã hội */
+  .footer-info {
+    text-align: center;
+    font-size: 12px;
+    margin-right: 150px;
+  }
+  
+  .footer-info p {
+    margin: 10px 0;
+  }
+  
+  .footer-info a {
+    color: #ff9900;
+    text-decoration: none;
+  }
+  
+  .footer-info a:hover {
+    color: #00bcd4;
+  }
+  
+  /* Biểu tượng mạng xã hội */
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .social-icons i {
+    font-size: 24px;
+    color: #ff9900;
+    transition: color 0.3s;
+  }
+  
+  .social-icons i:hover {
+    color: #00bcd4;
+  }
+  /* Responsive cho footer */
+@media screen and (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-logo, .footer-menu, .footer-info {
+        margin-bottom: 20px;
+    }
+
+    .footer-menu ul {
+        padding: 0;
+    }
+
+    .footer-menu ul li {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+
+    .footer-info {
+        max-width: 100%;
+    }
+}

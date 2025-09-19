@@ -1,0 +1,150 @@
+/* thiết lập khoảng cách chính cho phần nội dung*/
+/* main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: #333;
+} */
+main {
+  margin-top: 5%;
+  background-color: #333;
+}
+.thucdon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+#banner_thucdon {
+    position: relative; /* Đặt vị trí tương đối để sử dụng ::before */
+    background-color: #fff;
+    background-image: url("../images/anhthucdongioithieu.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 50px 133px;
+    height: 700px;
+    background-repeat: no-repeat;
+}
+
+#banner_thucdon::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Lớp phủ màu đen với độ mờ 50% */
+    z-index: 1; /* Lớp phủ nằm trên hình nền nhưng dưới nội dung */
+}
+/*căn nội dung trong banner*/
+.box_center {
+    position: relative; /* Đảm bảo nội dung nằm trên lớp phủ */
+    z-index: 2; /* Nội dung nằm trên lớp phủ */
+}
+
+.box_center h2, .box_center nav {
+    text-align: center;
+    color: #fff;
+    font-size: 32px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    text-transform: uppercase;
+}
+.box_center nav a {
+    color: #fff;
+    font-size: 16px;
+}
+
+
+.menu-container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #fff;
+    padding: 40px 20px; /* Thêm khoảng cách xung quanh nội dung */
+}
+
+.menu-title {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.separator {
+    color: gold;
+    margin: 10px 0;
+}
+
+.menu-description {
+    font-size: 16px;
+    color: #bbb;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+
+/* ==menu thực đơn từng giá */
+/* ==MENU THỨC ĂN GIÁ THÀNH TỪNG MÓN */
+.menu-thucdon {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép xuống hàng */
+    gap: 20px;
+    max-width: 1200px; /* Tăng chiều rộng tổng thể để mỗi hàng chứa 3 cột */
+    justify-content: center;
+    padding: 20px;
+  }
+
+  
+  .menu-column {
+     width: calc(33.33% - 20px); /* Đảm bảo mỗi menu chiếm 1/3 chiều rộng của container */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px; /* Khoảng cách giữa các hàng */
+    box-sizing: border-box; /* Đảm bảo không bị tràn lề */
+  }
+  
+  .menu-column h2 {
+    text-align: center;
+    color: #ffcc00;
+    margin-bottom: 20px;
+  }
+  
+  .menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #444;
+  }
+  
+  .menu-item img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+  }
+  
+  .item-name {
+    flex-grow: 1;
+    padding: 0 10px;
+    color: #000;
+  }
+  
+  .item-price {
+    color: #ffcc00;
+    min-width: 80px; /* Đảm bảo phần giá tiền có chiều rộng cố định */
+  text-align: right; /* Căn lề phải cho giá tiền */
+  white-space: nowrap; /* Ngăn giá tiền xuống hàng */
+  }
+  
+  
+
+

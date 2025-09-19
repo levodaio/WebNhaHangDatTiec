@@ -1,0 +1,186 @@
+/* Tổng thể cho trang */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+main {
+    padding-top: 120px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Container của phần Profile */
+.profile-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Menu trái */
+.profile-menu {
+    flex: 1 1 200px;
+    max-width: 250px;
+    background: #4f5051;
+    border-radius: 10px;
+    color: #fff;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-menu li {
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.profile-menu li.active,
+.profile-menu li:hover {
+    background-color: #3b3c3d;
+}
+
+/* Nội dung Profile */
+.profile-content {
+    flex: 3;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Phần thông tin tài khoản */
+.profile-section {
+    display: none;
+}
+
+.profile-section.active {
+    display: block;
+}
+
+.profile-section h2 {
+    font-size: 24px;
+    color: #d98a17;
+    margin-bottom: 20px;
+}
+
+.profile-section form div {
+    margin-bottom: 15px;
+}
+
+.profile-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.profile-section input,
+.profile-section select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.profile-section button {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #d98a17;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.profile-section button:hover {
+    background-color: #e0ac5e;
+}
+
+/* Phần lịch sử mua hàng */
+.profile-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.profile-section table th,
+.profile-section table td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.profile-section table th {
+    background-color: #4f5051;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.profile-section table td {
+    background-color: #f9f9f9;
+}
+
+.profile-section table td a {
+    color: #d98a17;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.profile-section table td a:hover {
+    text-decoration: underline;
+}
+
+.profile-section table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+    }
+
+    .profile-menu {
+        max-width: 100%;
+    }
+
+    .profile-content {
+        padding: 15px;
+    }
+
+    .profile-section table th,
+    .profile-section table td {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .profile-section input,
+    .profile-section select,
+    .profile-section button {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
